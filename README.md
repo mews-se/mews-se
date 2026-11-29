@@ -31,7 +31,7 @@ I'm Martin, a Linux tinkerer from Stockholm, Sweden. Small Bash tools for Debian
 
 **Windows**
 - [no-new-outlook](https://github.com/mews-se/no-new-outlook): removes new Outlook and keeps it from coming back
-- [TPFanCtrl2](https://github.com/mews-se/TPFanCtrl2): fan control for ThinkPads on Windows 10/11, a service engine plus a tray client, carrying on the archived TPFanCtrl2 line
+- [TPFanCtrl2](https://github.com/mews-se/TPFanCtrl2): fan control for ThinkPads on Windows 10/11, a service engine plus a tray client, continuing the TPFanCtrl2 line
 
 ## 📈 Stats
 
