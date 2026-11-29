@@ -22,8 +22,7 @@ I'm Martin, a Linux tinkerer from Stockholm, Sweden. Small Bash tools for Debian
 - [Debris](https://github.com/mews-se/debris): Mac cleaner that finds what is left of apps you no longer have, uninstalls apps together with everything they own and clears caches and developer junk. It shows the list first and moves things to the Trash rather than deleting them. [Download](https://github.com/mews-se/debris/releases/latest) · [debris.martinstockzell.se](https://debris.martinstockzell.se/)
 
 **Keeping Dell machines cool on Linux**
-- [dellfan](https://github.com/mews-se/dellfan): fan control for Dell OptiPlex desktops, detecting what the machine supports and setting it up
-- [dell-bios-fan-control](https://github.com/mews-se/dell-bios-fan-control): toggle SMBIOS automatic fan control on Dell machines
+- [dellfan](https://github.com/mews-se/dellfan): fan control for Dell OptiPlex desktops, detecting what the machine supports and setting it up, with the SMM helper that turns the BIOS fan control off when the kernel driver cannot
 
 **Debian host tooling**
 - [hostctl](https://github.com/mews-se/hostctl): one command to update, inspect and manage your hosts
