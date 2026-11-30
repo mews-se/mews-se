@@ -14,6 +14,7 @@ I'm Martin, a Linux tinkerer from Stockholm, Sweden. Small Bash tools for Debian
 **Tesla**
 - [WallConnectorLog](https://github.com/mews-se/wallconnectorlog): self-hosted logger for the Tesla Wall Connector Gen 3. The charger keeps no history, so this polls its local API around the clock and derives real charge sessions, with a built-in web page and a Grafana dashboard
 - [teslausb-lite](https://github.com/mews-se/teslausb-lite): a Raspberry Pi as the car's USB drives. Sentry and dashcam clips go to your cloud storage with rclone once the car is home, and the light show, boombox and lock chime drives are filled from a cloud folder. One script, one service, one config file
+- [TeslaCam viewer](https://github.com/mews-se/teslacam-viewer): plays TeslaCam clips in the browser with all cameras in sync and draws the telemetry the car stores in them as a dashboard: speed, pedals, steering, Autopilot state, g-force and the route. Nothing is uploaded. [teslacam.martinstockzell.se](https://teslacam.martinstockzell.se/)
 - [teslamate-maintenance](https://github.com/mews-se/teslamate-maintenance): the maintenance chapter of the [TeslaMate](https://github.com/teslamate-org/teslamate) docs as one interactive menu: verified backups, guarded restores, closing or deleting drives and charges, PostgreSQL major upgrades
 
 **Apple**
