@@ -9,7 +9,7 @@ I'm Martin, a Linux tinkerer from Stockholm, Sweden. Small Bash tools for Debian
 - [avfallsanteckning](https://github.com/mews-se/avfallsanteckning): hazardous waste records for Swedish businesses under 6 kap. avfallsförordningen: deadlines in working days, PDFs, and a status that shows when the report to Naturvårdsverket is filed, self-hosted with no accounts anywhere
 - [docker-observium](https://github.com/mews-se/docker-observium): unofficial Docker image for Observium CE, rebuilt weekly for amd64/arm64, mirrored to [Docker Hub](https://hub.docker.com/r/mewsse/observium)
 - [observium-ce-archive](https://github.com/mews-se/observium-ce-archive): keeps every Observium CE build around, since upstream only ever publishes the latest one
-- [dietpi-factory](https://github.com/mews-se/dietpi-factory): deploy preconfigured headless [DietPi](https://github.com/MichaIng/DietPi) from one wizard profile, to Proxmox containers and VMs, Pi images or bare metal
+- [dietpi-factory](https://github.com/mews-se/dietpi-factory): deploy preconfigured headless [DietPi](https://github.com/MichaIng/DietPi) from one wizard profile, to Proxmox VMs, Pi images, bare metal or a Debian system that is already running
 
 **Tesla**
 - [WallConnectorLog](https://github.com/mews-se/wallconnectorlog): self-hosted logger for the Tesla Wall Connector Gen 3. The charger keeps no history, so this polls its local API around the clock and derives real charge sessions, with a built-in web page and a Grafana dashboard
