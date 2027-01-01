@@ -28,7 +28,6 @@ I'm Martin, a Linux tinkerer from Stockholm, Sweden. Small Bash tools for Debian
 - [dellfan](https://github.com/mews-se/dellfan): fan control for Dell OptiPlex desktops, detecting what the machine supports and setting it up, with the SMM helper that turns the BIOS fan control off when the kernel driver cannot
 
 **Debian host tooling**
-- [hostctl](https://github.com/mews-se/hostctl): one command to update, inspect and manage your hosts
 - [geodebtest](https://github.com/mews-se/geodebtest): autodetects your location and benchmarks your country's Debian mirrors
 - [update-fastfetch](https://github.com/mews-se/update-fastfetch): keep [fastfetch](https://github.com/fastfetch-cli/fastfetch) up to date on Debian without waiting for the repos
 
